@@ -24,8 +24,8 @@ Shortcuts
 
 ### 🔴 Bamboo Jungle
 ### 🔴 Basalt Deltas
-### 🔴 Beach
-### 🔴 Birch Forest
+### 🔴 Beach (Voyager)
+### 🔴 Birch Forest (Origin of Fairy Tales)
 ### 🔴 Cherry Grove
 ### 🔴 Cold Ocean
 ### 🔴 Crimson Forest
@@ -34,11 +34,11 @@ Shortcuts
 ### 🔴 Deep Dark
 ### 🔴 Deep Frozen Ocean
 ### 🔴 Deep Lukewarm Ocean
-### 🔴 Deep Ocean
-### 🔴 Desert
+### 🔴 Deep Ocean (God's Destruction)
+### 🔴 Desert (Land of Despair)
 ### 🔴 Dripstone Caves
 ### 🔴 End Barrens
-### 🔴 End Highlands
+### 🔴 End Highlands (The Empyrean)
 ### 🔴 End Midlands
 ### 🔴 Eroded Badlands
 ### 🔴 Flower Forest
@@ -57,23 +57,23 @@ Shortcuts
 ### 🔴 Frozen Peaks
 ### 🔴 Frozen River
 ### 🔴 Grove
-### 🔴 Ice Spikes
+### 🔴 Ice Spikes (Ice City)
 ### 🔴 Jagged Peaks
-### 🔴 Jungle
+### 🔴 Jungle (Overgrown)
 ### 🔴 Lukewarm Ocean
 ### 🔴 Lush Caves
 ### 🔴 Mangrove Swamp
-### 🔴 Meadow
-### 🔴 Mushroom Fields
+### 🔴 Meadow (Highlands)
+### 🔴 Mushroom Fields (Light in The Night)
 ### 🔴 Nether Wastes
 ### 🔴 Ocean
-### 🔴 Old Growth Birch Forest
-### 🔴 Old Growth Pine Taiga
-### 🔴 Old Growth Spruce Taiga
-### 🔴 Plains
+### 🔴 Old Growth Birch Forest (Secret City)
+### 🔴 Old Growth Pine Taiga (Ground Kingdom)
+### 🔴 Old Growth Spruce Taiga (Tower of Gods)
+### 🔴 Plains (Traveller's Dream)
 ### 🔴 River
-### 🔴 Savanna
-### 🔴 Savanna Plateau
+### 🔴 Savanna (Far land)
+### 🔴 Savanna Plateau (The Last Sun)
 ### 🔴 Small End Islands
 ### 🔴 Snowy Beach
 
@@ -112,9 +112,9 @@ Shortcuts
 
 
 ### 🔴 Stony Peaks
-### 🔴 Stony Shore
+### 🔴 Stony Shore (The Ship Graveyard)
 ### 🔴 Sunflower Plains
-### 🔴 Swamp
+### 🔴 Swamp (Forest of Whispers)
 
 
 
@@ -128,13 +128,13 @@ Shortcuts
 
 ### 🔴 The End
 ### 🔴 The Void
-### 🔴 Warm Ocean
+### 🔴 Warm Ocean (Lerna)
 ### 🔴 Warped Forest
 ### 🔴 Windswept Forest
 ### 🔴 Windswept Gravelly Hills
-### 🔴 Windswept Hills
+### 🔴 Windswept Hills (Paradise)
 ### 🔴 Windswept Savanna
-### 🔴 Wooded Badlands
+### 🔴 Wooded Badlands (Unexplored Forest)
 
 
 
@@ -213,7 +213,7 @@ Shortcuts
 
 
 
-### 🟢 Pasture
+### 🟢 Pasture ()
 
 > * Malus Domestica
 

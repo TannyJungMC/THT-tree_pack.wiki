@@ -4,7 +4,7 @@
 
 
 
-### Badlands (Solar Apocalypse)
+### ✔ Badlands (Solar Apocalypse)
 
 > * Terra Spike
 
@@ -35,7 +35,7 @@
 
 
 
-### Forest
+### ✔ Forest
 
 > * Falcon
 
@@ -69,7 +69,7 @@
 
 
 
-### Snowy Plains (Winter Apocalypse)
+### ✔ Snowy Plains (Winter Apocalypse)
 
 > * Snowland
 
@@ -81,7 +81,7 @@
 
 
 
-### Snowy Taiga (White Forest)
+### ✔ Snowy Taiga (White Forest)
 
 > * Snow White
 
@@ -93,7 +93,7 @@
 
 
 
-### Sparse Jungle (Strange Evolution)
+### ✔ Sparse Jungle (Strange Evolution)
 
 > * Bush
 
@@ -108,7 +108,7 @@
 
 
 
-### Taiga (Boreal)
+### ✔ Taiga (Boreal)
 
 > * Wendy
 
@@ -162,7 +162,7 @@
 
 
 
-### New Land (Lush Desert)
+### ✔ Lush Desert (New Land)
 
 > * Bush
 
@@ -175,7 +175,7 @@
 
 
 
-### Blue Light of The Swamp (Marsh)
+### ✔ Marsh (Blue Light of The Swamp)
 
 > * Old Witch
 
@@ -192,7 +192,7 @@
 ### Ominous Woods
 ### Orchard
 
-### Old Vibe (Origin Valley)
+### ✔ Origin Valley (Old Vibe)
 
 > * Alpha Oak
 > * Beta Oak
@@ -230,7 +230,7 @@
 
 
 
-### Woodland
+### ✔ Woodland
 
 > * Rust
 

@@ -1,5 +1,6 @@
-Fast Travel
-
+Biomes
+> * [Vanilla](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#vanilla)
+> * [Biome O'Plenty](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#biome_oplenty)
 
 
 

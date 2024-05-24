@@ -4,7 +4,7 @@
 
 
 
-### ✔ Badlands (Solar Apocalypse)
+### ✓ Badlands (Solar Apocalypse)
 
 > * Terra Spike
 

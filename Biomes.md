@@ -47,9 +47,9 @@
 
 ### Origin Valley
 
-Species
-* Alpha Oak
-* Beta Oak
+> Species
+> * Alpha Oak
+> * Beta Oak
 
 ![2024-05-24_20 50 54](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/503d8b16-5767-4ed8-8d27-6c96a97e0157)
 

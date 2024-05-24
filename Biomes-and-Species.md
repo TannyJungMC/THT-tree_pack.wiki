@@ -4,7 +4,7 @@
 
 
 
-### ✅ Badlands (Solar Apocalypse)
+### 🟢 Badlands (Solar Apocalypse)
 
 > * Terra Spike
 
@@ -12,30 +12,30 @@
 
 
 
-### 🅾️ Bamboo Jungle
-### 🅾️ Basalt Deltas
-### 🅾️ Beach
-### 🅾️ Birch Forest
-### 🅾️ Cherry Grove
-### 🅾️ Cold Ocean
-### 🅾️ Crimson Forest
-### 🅾️ Dark Forest
-### 🅾️ Deep Cold Ocean
-### 🅾️ Deep Dark
-### 🅾️ Deep Frozen Ocean
-### 🅾️ Deep Lukewarm Ocean
-### 🅾️ Deep Ocean
-### 🅾️ Desert
-### 🅾️ Dripstone Caves
-### 🅾️ End Barrens
-### 🅾️ End Highlands
-### 🅾️ End Midlands
-### 🅾️ Eroded Badlands
-### 🅾️ Flower Forest
+### ⚫ Bamboo Jungle
+### ⚫ Basalt Deltas
+### ⚫ Beach
+### ⚫ Birch Forest
+### ⚫ Cherry Grove
+### ⚫ Cold Ocean
+### ⚫ Crimson Forest
+### ⚫ Dark Forest
+### ⚫ Deep Cold Ocean
+### ⚫ Deep Dark
+### ⚫ Deep Frozen Ocean
+### ⚫ Deep Lukewarm Ocean
+### ⚫ Deep Ocean
+### ⚫ Desert
+### ⚫ Dripstone Caves
+### ⚫ End Barrens
+### ⚫ End Highlands
+### ⚫ End Midlands
+### ⚫ Eroded Badlands
+### ⚫ Flower Forest
 
 
 
-### ✅ Forest
+### 🟢 Forest
 
 > * Falcon
 
@@ -43,33 +43,33 @@
 
 
 
-### 🅾️ Frozen Ocean
-### 🅾️ Frozen Peaks
-### 🅾️ Frozen River
-### 🅾️ Grove
-### 🅾️ Ice Spikes
-### 🅾️ Jagged Peaks
-### 🅾️ Jungle
-### 🅾️ Lukewarm Ocean
-### 🅾️ Lush Caves
-### 🅾️ Mangrove Swamp
-### 🅾️ Meadow
-### 🅾️ Mushroom Fields
-### 🅾️ Nether Wastes
-### 🅾️ Ocean
-### 🅾️ Old Growth Birch Forest
-### 🅾️ Old Growth Pine Taiga
-### 🅾️ Old Growth Spruce Taiga
-### 🅾️ Plains
-### 🅾️ River
-### 🅾️ Savanna
-### 🅾️ Savanna Plateau
-### 🅾️ Small End Islands
-### 🅾️ Snowy Beach
+### ⚫ Frozen Ocean
+### ⚫ Frozen Peaks
+### ⚫ Frozen River
+### ⚫ Grove
+### ⚫ Ice Spikes
+### ⚫ Jagged Peaks
+### ⚫ Jungle
+### ⚫ Lukewarm Ocean
+### ⚫ Lush Caves
+### ⚫ Mangrove Swamp
+### ⚫ Meadow
+### ⚫ Mushroom Fields
+### ⚫ Nether Wastes
+### ⚫ Ocean
+### ⚫ Old Growth Birch Forest
+### ⚫ Old Growth Pine Taiga
+### ⚫ Old Growth Spruce Taiga
+### ⚫ Plains
+### ⚫ River
+### ⚫ Savanna
+### ⚫ Savanna Plateau
+### ⚫ Small End Islands
+### ⚫ Snowy Beach
 
 
 
-### ✅ Snowy Plains (Winter Apocalypse)
+### 🟢 Snowy Plains (Winter Apocalypse)
 
 > * Snowland
 
@@ -77,11 +77,11 @@
 
 
 
-### 🅾️ Snowy Slopes
+### ⚫ Snowy Slopes
 
 
 
-### ✅ Snowy Taiga (White Forest)
+### 🟢 Snowy Taiga (White Forest)
 
 > * Snow White
 
@@ -89,11 +89,11 @@
 
 
 
-### 🅾️ Soul Sand Valley
+### ⚫ Soul Sand Valley
 
 
 
-### ✅ Sparse Jungle (Strange Evolution)
+### 🟢 Sparse Jungle (Strange Evolution)
 
 > * Bush
 
@@ -101,14 +101,14 @@
 
 
 
-### 🅾️ Stony Peaks
-### 🅾️ Stony Shore
-### 🅾️ Sunflower Plains
-### 🅾️ Swamp
+### ⚫ Stony Peaks
+### ⚫ Stony Shore
+### ⚫ Sunflower Plains
+### ⚫ Swamp
 
 
 
-### ✅ Taiga (Boreal)
+### 🟢 Taiga (Boreal)
 
 > * Wendy
 
@@ -116,15 +116,15 @@
 
 
 
-### 🅾️ The End
-### 🅾️ The Void
-### 🅾️ Warm Ocean
-### 🅾️ Warped Forest
-### 🅾️ Windswept Forest
-### 🅾️ Windswept Gravelly Hills
-### 🅾️ Windswept Hills
-### 🅾️ Windswept Savanna
-### 🅾️ Wooded Badlands
+### ⚫ The End
+### ⚫ The Void
+### ⚫ Warm Ocean
+### ⚫ Warped Forest
+### ⚫ Windswept Forest
+### ⚫ Windswept Gravelly Hills
+### ⚫ Windswept Hills
+### ⚫ Windswept Savanna
+### ⚫ Wooded Badlands
 
 
 
@@ -136,33 +136,33 @@
 
 
 
-### 🅾️ Auroral Garden
-### 🅾️ Bayou
-### 🅾️ Bog
-### 🅾️ Clover Patch
-### 🅾️ Cold Desert
-### 🅾️ Coniferous Forest
-### 🅾️ Crag
-### 🅾️ Crystalline Chasm
-### 🅾️ Dead Forest
-### 🅾️ Dryland
-### 🅾️ Dune Beach
-### 🅾️ Erupting Inferno
-### 🅾️ Field
-### 🅾️ Fir Clearing
-### 🅾️ Floodplain
-### 🅾️ Forested Field
-### 🅾️ Fungal Jungle
-### 🅾️ Glowing Grotto
-### 🅾️ Grassland
-### 🅾️ Highland
-### 🅾️ Jade Cliffs
-### 🅾️ Lavender Field
-### 🅾️ Lavender Forest
+### ⚫ Auroral Garden
+### ⚫ Bayou
+### ⚫ Bog
+### ⚫ Clover Patch
+### ⚫ Cold Desert
+### ⚫ Coniferous Forest
+### ⚫ Crag
+### ⚫ Crystalline Chasm
+### ⚫ Dead Forest
+### ⚫ Dryland
+### ⚫ Dune Beach
+### ⚫ Erupting Inferno
+### ⚫ Field
+### ⚫ Fir Clearing
+### ⚫ Floodplain
+### ⚫ Forested Field
+### ⚫ Fungal Jungle
+### ⚫ Glowing Grotto
+### ⚫ Grassland
+### ⚫ Highland
+### ⚫ Jade Cliffs
+### ⚫ Lavender Field
+### ⚫ Lavender Forest
 
 
 
-### ✅ Lush Desert (New Land)
+### 🟢 Lush Desert (New Land)
 
 > * Bush
 
@@ -170,12 +170,12 @@
 
 
 
-### 🅾️ Lush Savanna
-### 🅾️ Maple Woods
+### ⚫ Lush Savanna
+### ⚫ Maple Woods
 
 
 
-### ✅ Marsh (Blue Light of The Swamp)
+### 🟢 Marsh (Blue Light of The Swamp)
 
 > * Old Witch
 
@@ -183,16 +183,16 @@
 
 
 
-### 🅾️ Mediterranean Forest
-### 🅾️ Moor
-### 🅾️ Muskeg
-### 🅾️ Mystic Grove
-### 🅾️ Old Growth Dead Forest
-### 🅾️ Old Growth Woodland
-### 🅾️ Ominous Woods
-### 🅾️ Orchard
+### ⚫ Mediterranean Forest
+### ⚫ Moor
+### ⚫ Muskeg
+### ⚫ Mystic Grove
+### ⚫ Old Growth Dead Forest
+### ⚫ Old Growth Woodland
+### ⚫ Ominous Woods
+### ⚫ Orchard
 
-### ✅ Origin Valley (Old Vibe)
+### 🟢 Origin Valley (Old Vibe)
 
 > * Alpha Oak
 > * Beta Oak
@@ -201,36 +201,36 @@
 
 
 
-### 🅾️ Pasture
-### 🅾️ Prairie
-### 🅾️ Pumpkin Patch
-### 🅾️ Rainforest
-### 🅾️ Redwood Forest
-### 🅾️ Rocky Rainforest
-### 🅾️ Rocky Shrubland
-### 🅾️ Scrubland
-### 🅾️ Seasonal Forest
-### 🅾️ Seasonal Orchard
-### 🅾️ Shrubland
-### 🅾️ Snowblossom Grove
-### 🅾️ Snowy Coniferous Forest
-### 🅾️ Snowy Fir Clearing
-### 🅾️ Snowy Maple Woods
-### 🅾️ Spider Nest
-### 🅾️ Tropics
-### 🅾️ Tundra
-### 🅾️ Undergrowth
-### 🅾️ Visceral Heap
-### 🅾️ Volcanic Plains
-### 🅾️ Volcano
-### 🅾️ Wasteland
-### 🅾️ Wasteland Steppe
-### 🅾️ Wetland
-### 🅾️ Withered Abyss
+### ⚫ Pasture
+### ⚫ Prairie
+### ⚫ Pumpkin Patch
+### ⚫ Rainforest
+### ⚫ Redwood Forest
+### ⚫ Rocky Rainforest
+### ⚫ Rocky Shrubland
+### ⚫ Scrubland
+### ⚫ Seasonal Forest
+### ⚫ Seasonal Orchard
+### ⚫ Shrubland
+### ⚫ Snowblossom Grove
+### ⚫ Snowy Coniferous Forest
+### ⚫ Snowy Fir Clearing
+### ⚫ Snowy Maple Woods
+### ⚫ Spider Nest
+### ⚫ Tropics
+### ⚫ Tundra
+### ⚫ Undergrowth
+### ⚫ Visceral Heap
+### ⚫ Volcanic Plains
+### ⚫ Volcano
+### ⚫ Wasteland
+### ⚫ Wasteland Steppe
+### ⚫ Wetland
+### ⚫ Withered Abyss
 
 
 
-### ✅ Woodland
+### 🟢 Woodland
 
 > * Rust
 

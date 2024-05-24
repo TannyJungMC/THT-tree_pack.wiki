@@ -47,7 +47,6 @@
 
 ### Origin Valley
 
-> Species
 > * [Alpha Oak](https://github.com/TannyJungMC/THT-tree_pack/wiki/Species#alpha-oak)
 > * [Beta Oak](https://github.com/TannyJungMC/THT-tree_pack/wiki/Species#beta-oak)
 

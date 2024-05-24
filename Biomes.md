@@ -1,10 +1,7 @@
 # Vanilla
 
-
-# Biome O'Plenty
-
-# Vanilla
-
+* Forest
+* Sparse Jungle
 
 # Biome O'Plenty
 

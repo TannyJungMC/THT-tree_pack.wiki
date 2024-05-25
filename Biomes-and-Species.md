@@ -230,7 +230,15 @@ Shortcuts
 
 
 ### 🔴 Prairie
-### 🔴 Pumpkin Patch
+
+
+
+### 🟢 Pumpkin Patch
+> * Pumpkin
+![2024-05-26_02 58 48](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/dccdd3f6-60ce-4b6a-8668-92eb80e116ce)
+
+
+
 ### 🔴 Rainforest
 ### 🔴 Redwood Forest
 ### 🔴 Rocky Rainforest

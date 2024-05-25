@@ -37,7 +37,7 @@ Shortcuts
 
 
 
-### 🔴 Deep Ocean (God's Destruction)
+### 🟢 Deep Ocean (God's Destruction)
 
 > * Stone Spike
 
@@ -70,7 +70,7 @@ Shortcuts
 
 
 
-### 🔴 Ice Spikes (Ice City)
+### 🟢 Ice Spikes (Ice City)
 
 > * Ice Spike
 

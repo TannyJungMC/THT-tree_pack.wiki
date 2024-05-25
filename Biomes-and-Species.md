@@ -222,7 +222,7 @@ Shortcuts
 
 
 
-### 🟢 Pasture ()
+### 🟢 Pasture
 > * Malus Domestica
 
 ![2024-05-25_01 22 58](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/1a451dcc-1e63-4f35-8b2d-682c79c247de)

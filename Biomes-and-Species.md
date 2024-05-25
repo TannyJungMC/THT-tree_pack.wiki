@@ -34,7 +34,17 @@ Shortcuts
 ### 🔴 Deep Dark
 ### 🔴 Deep Frozen Ocean
 ### 🔴 Deep Lukewarm Ocean
+
+
+
 ### 🔴 Deep Ocean (God's Destruction)
+
+> * Stone Spike
+
+![2024-05-25_20 47 15](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/5dc07a77-819f-477e-be61-6ce840b9bf77)
+
+
+
 ### 🔴 Desert (Land of Despair)
 ### 🔴 Dripstone Caves
 ### 🔴 End Barrens
@@ -57,7 +67,17 @@ Shortcuts
 ### 🔴 Frozen Peaks
 ### 🔴 Frozen River
 ### 🔴 Grove
+
+
+
 ### 🔴 Ice Spikes (Ice City)
+
+> * Ice Spike
+
+![2024-05-25_23 54 09](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/44ca88b5-06f4-401a-b3ae-6dee094034f3)
+
+
+
 ### 🔴 Jagged Peaks
 ### 🔴 Jungle (Overgrown)
 ### 🔴 Lukewarm Ocean

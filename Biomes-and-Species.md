@@ -23,7 +23,7 @@ Shortcuts
 
 ### 🔴 Bamboo Jungle
 ### 🔴 Basalt Deltas
-### 🔴 Beach (Voyager)
+### 🔴 Beach (Voyagers)
 ### 🔴 Birch Forest (Origin of Fairy Tales)
 ### 🔴 Cherry Grove
 ### 🔴 Cold Ocean

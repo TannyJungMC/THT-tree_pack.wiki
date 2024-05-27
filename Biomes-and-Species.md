@@ -2,6 +2,12 @@ Shortcuts
 > * [Vanilla](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#vanilla)
 > * [Biome O'Plenty](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#biome-oplenty)
 
+Symbols
+> * ⚫ = Not Supported (like void biome, update for what...)
+> * 🔴 = Not Update Yet
+> * 🟡 = Work in Progress
+> * 🟢 = Supported
+
 
 
 
@@ -33,14 +39,21 @@ Shortcuts
 
 
 
-### 🔴 Birch Forest (Origin of Fairy Tales)
+### 🟢 Birch Forest (Origin of Fairy Tales)
+> * Agathos
+
+![2024-05-28_03 43 42](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/ea143d7c-7e5b-432a-8e4f-4fbfd037b6be)
+
+
+
+
 ### 🔴 Cherry Grove
 ### 🔴 Cold Ocean
 ### 🔴 Crimson Forest
 
 
 
-### 🟢 Dark Forest (Shadowland & Aetherland)
+### 🟡 Dark Forest (Shadowland & Aetherland)
 > * Tower of The Forest
 
 ![2024-05-28_00 27 33](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/61520aec-ac40-474e-8c9a-da93b7968f27)
@@ -119,7 +132,13 @@ Shortcuts
 ### 🔴 Old Growth Birch Forest (Secret City)
 ### 🔴 Old Growth Pine Taiga (Ground Kingdom)
 ### 🔴 Old Growth Spruce Taiga (Tower of Gods)
-### 🔴 Plains (Traveller's Dream)
+
+
+
+### 🟢 Plains (Traveller's Dream)
+> * Halcyon
+
+![2024-05-28_02 11 52](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/ac18efa4-e266-43e3-a89c-403dfc947c83)
 
 
 

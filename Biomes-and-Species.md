@@ -85,7 +85,16 @@ Shortcuts
 ### 🔴 Lukewarm Ocean
 ### 🔴 Lush Caves
 ### 🔴 Mangrove Swamp
-### 🔴 Meadow (Highlands)
+
+
+
+### 🟢 Meadow (Highlands)
+> * Yokai
+
+![2024-05-27_16 19 08](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/ea478744-8c37-4d9f-99aa-8329237872d9)
+
+
+
 ### 🔴 Mushroom Fields (Light in The Night)
 ### 🔴 Nether Wastes
 ### 🔴 Ocean

@@ -32,7 +32,7 @@ Symbols
 
 
 
-### 🟢 Beach (Voyagers)
+### 🟡 Beach (Voyagers)
 > * Stone
 
 ![2024-05-27_19 27 18](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/a732f514-be7e-449d-9fca-1323acb5087e)

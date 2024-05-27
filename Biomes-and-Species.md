@@ -23,7 +23,16 @@ Shortcuts
 
 ### 🔴 Bamboo Jungle
 ### 🔴 Basalt Deltas
-### 🔴 Beach (Voyagers)
+
+
+
+### 🟢 Beach (Voyagers)
+> * Stone
+
+![2024-05-27_19 27 18](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/a732f514-be7e-449d-9fca-1323acb5087e)
+
+
+
 ### 🔴 Birch Forest (Origin of Fairy Tales)
 ### 🔴 Cherry Grove
 ### 🔴 Cold Ocean
@@ -102,7 +111,16 @@ Shortcuts
 ### 🔴 Old Growth Pine Taiga (Ground Kingdom)
 ### 🔴 Old Growth Spruce Taiga (Tower of Gods)
 ### 🔴 Plains (Traveller's Dream)
-### 🔴 River
+
+
+
+### 🟢 River
+> * Stone Mossy
+
+![2024-05-27_19 21 06](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9c9ec7a5-107b-49d7-85ff-02f7224c8a1c)
+
+
+
 ### 🔴 Savanna (Far land)
 ### 🔴 Savanna Plateau (The Last Sun)
 ### 🔴 Small End Islands

@@ -1,12 +1,12 @@
-Shortcuts
-> * [Vanilla](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#vanilla)
-> * [Biome O'Plenty](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#biome-oplenty)
-
 Symbols
 > * ⚫ = Not Supported (like void biome, update for what...)
 > * 🔴 = Not Update Yet
 > * 🟡 = Work in Progress
 > * 🟢 = Supported
+
+Shortcuts
+> * [Vanilla](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#vanilla)
+> * [Biome O'Plenty](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#biome-oplenty)
 
 
 

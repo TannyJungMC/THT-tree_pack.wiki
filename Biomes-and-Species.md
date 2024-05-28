@@ -130,7 +130,7 @@ Shortcuts
 ### 🔴 Nether Wastes
 ### 🔴 Ocean
 ### 🔴 Old Growth Birch Forest (Secret City)
-### 🔴 Old Growth Pine Taiga (Ground Kingdom)
+### 🔴 Old Growth Pine Taiga (The Ground Kingdom)
 ### 🔴 Old Growth Spruce Taiga (Tower of Gods)
 
 

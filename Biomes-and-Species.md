@@ -33,7 +33,7 @@ Shortcuts
 
 
 ### 🟡 Beach (Voyagers)
-> * Stone
+> * Rock
 
 ![2024-05-27_19 27 18](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/a732f514-be7e-449d-9fca-1323acb5087e)
 
@@ -152,7 +152,7 @@ Shortcuts
 
 
 ### 🟢 River
-> * Stone Mossy
+> * Rock Mossy
 
 ![2024-05-27_19 21 06](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9c9ec7a5-107b-49d7-85ff-02f7224c8a1c)
 

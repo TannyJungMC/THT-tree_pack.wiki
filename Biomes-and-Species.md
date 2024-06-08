@@ -79,9 +79,11 @@ Shortcuts
 
 
 
-### 🔴 Desert
+### 🟢 Desert
 > * **Theme Name** : Land of Despair
-> * **Species** : ?
+> * **Species** : The Aspirant
+
+![2024-06-09_00 26 09](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/aa5285d5-b96d-4313-b74c-76fdefaffab3)
 
 
 
@@ -99,10 +101,10 @@ Shortcuts
 
 
 ### 🟢 Flower Forest
-> * **Theme Name** : ?
-> * **Species** : Beekeeper
+> * **Theme Name** : Wonderland
+> * **Species** : Beekeeper / Beanstalk
 
-![2024-05-26_22 52 08](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/3e49f458-cde5-4072-8a87-8b0f75ad9baa)
+![2024-06-09_02 16 00](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/d5536964-42e9-43c4-b6b1-76fe19507b17)
 
 
 

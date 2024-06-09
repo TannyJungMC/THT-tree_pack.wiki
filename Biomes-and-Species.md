@@ -166,9 +166,11 @@ Shortcuts
 
 
 
-### 🔴 Old Growth Pine Taiga
+### 🟡 Old Growth Pine Taiga
 > * **Theme Name** : The Ground Kingdom
-> * **Species** : ?
+> * **Species** : Legion
+
+![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/e1998a29-188d-4f46-82d8-7e76ca917543)
 
 
 

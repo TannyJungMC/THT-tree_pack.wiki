@@ -241,9 +241,9 @@ Shortcuts
 
 ### 🟢 Sparse Jungle
 > * **Theme Name** : Strange Evolution
-> * **Species** : Bush
+> * **Species** : Bush / Sky Island Chain
 
-![2024-05-24_21 43 25](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/11c239e2-7d5d-4c04-9e8a-d735b4039ac1)
+![2024-06-14_22 36 01](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/f528ddfd-577c-4254-be1f-83d863c1b29f)
 
 
 

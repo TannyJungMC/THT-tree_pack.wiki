@@ -190,7 +190,7 @@ Shortcuts
 
 ### 🟢 River
 > * **Theme Name** : ?
-> * **Species** : Rock Mossy
+> * **Species** : Rock (Mossy)
 
 ![2024-05-27_19 21 06](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9c9ec7a5-107b-49d7-85ff-02f7224c8a1c)
 
@@ -241,7 +241,7 @@ Shortcuts
 
 ### 🟢 Sparse Jungle
 > * **Theme Name** : Strange Evolution
-> * **Species** : Bush / Sky Island Chain
+> * **Species** : Bush / Sky Island (Chain)
 
 ![2024-06-14_22 36 01](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/f528ddfd-577c-4254-be1f-83d863c1b29f)
 

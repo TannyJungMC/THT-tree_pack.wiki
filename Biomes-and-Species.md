@@ -251,7 +251,7 @@ Shortcuts
 > * **Theme Name** : The Ship Graveyard
 > * **Species** : Bad Omen
 
-![2024-06-16_21 46 43](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/eb64fbfe-c3cf-4a78-8200-2ffa679780cb)
+![2024-06-16_21 53 34](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/019525d3-823b-440e-8c8a-3ab423ced5ba)
 
 
 

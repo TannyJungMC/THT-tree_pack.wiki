@@ -373,8 +373,6 @@ Shortcuts
 > * **Theme Name** : ?
 > * **Species** : Rust
 
-![2024-05-27_18 43 57](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/3bd95dd7-4d01-477c-9903-4cf26ae1704d)
-
 
 
 ### 🔴 Ominous Woods

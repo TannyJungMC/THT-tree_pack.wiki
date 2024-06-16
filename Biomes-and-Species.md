@@ -132,9 +132,11 @@ Shortcuts
 
 
 ### 🔴 Jagged Peaks
-### 🔴 Jungle
+### 🟢 Jungle
 > * **Theme Name** : Overgrown
-> * **Species** : ?
+> * **Species** : Sky Island (Chain)
+
+![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/c86b92df-b7ef-45a2-a96d-a0debc034fb7)
 
 
 
@@ -239,11 +241,11 @@ Shortcuts
 
 
 
-### 🟢 Sparse Jungle
+### 🟡 Sparse Jungle
 > * **Theme Name** : Strange Evolution
-> * **Species** : Bush / Sky Island (Chain)
+> * **Species** : Bush
 
-![2024-06-14_22 36 01](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/f528ddfd-577c-4254-be1f-83d863c1b29f)
+
 
 
 

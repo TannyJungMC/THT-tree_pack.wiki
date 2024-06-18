@@ -1,3 +1,1 @@
-**Shortcuts**
-* [Biomes](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes)
-* [Species](https://github.com/TannyJungMC/THT-tree_pack/wiki/Species)
+Wiki topics is at your right --->

@@ -3,7 +3,7 @@ Symbols
 > * 🔴 = Not Update Yet
 > * 🟡 = Work in Progress
 > * 🟢 = Available
-> * 🌐 = Can spawn in World Gen
+> * 🌐 = Can Spawn in World Gen
 > * 🔰 = No World Gen
 
 

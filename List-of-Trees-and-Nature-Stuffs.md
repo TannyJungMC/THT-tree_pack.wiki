@@ -75,6 +75,7 @@ Symbols
 ### 🟢 🌐 The Walking Tree
 ### 🟢 🌐 Tower of The Forest
 ### 🟢 🌐 Wendy
+![2024-06-18_18 28 51](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/5b7e079b-a32f-474f-8b87-8f6cc36672fd)
 
 ### 🟢 🌐 Yokai
 ![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/1785e565-7a41-4dbd-8237-36a35a51332c)

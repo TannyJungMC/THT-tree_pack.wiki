@@ -16,7 +16,7 @@ Symbols
 ### 🟢 🌐 Amathyst Spike
 
 ### 🟢 🌐 Art of Vines
-> ![2024-06-18_17 13 27](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/930e1e4b-3c37-4829-919e-cbc648b3813f)
+![2024-06-18_17 13 27](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/930e1e4b-3c37-4829-919e-cbc648b3813f)
 
 ### 🟢 🌐 Bad Omen
 

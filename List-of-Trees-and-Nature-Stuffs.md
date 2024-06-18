@@ -15,7 +15,7 @@ Symbols
 ### 🟢 🌐 Alpha Oak (Biome O'Plenty)
 ### 🟢 🌐 Amathyst Spike
 
-### 🟢 🌐 Art of Vines
+### 🟢 🔰 Art of Vines
 ![2024-06-18_17 13 27](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/930e1e4b-3c37-4829-919e-cbc648b3813f)
 
 ### 🟢 🌐 Bad Omen
@@ -31,7 +31,7 @@ Symbols
 ### 🟢 🌐 Bush
 ![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/0dde6748-d939-4136-95b1-2bfb6bbddf9d)
 
-### 🟢 🌐 Christmas Tree
+### 🟢 🔰 Christmas Tree
 ![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/b1f8b367-b4e6-4599-8cd2-95e48b10d74c)
 
 ### 🟢 🌐 Falcon
@@ -72,8 +72,9 @@ Symbols
 ### 🟢 🌐 Stone Spike
 ### 🟢 🌐 Terra Spike
 ### 🟢 🌐 The Aspirant
-### 🟢 🌐 The Walking Tree
+### 🟡 🌐 The Walking Tree
 ### 🟢 🌐 Tower of The Forest
+
 ### 🟢 🌐 Wendy
 ![2024-06-18_18 28 51](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/5b7e079b-a32f-474f-8b87-8f6cc36672fd)
 

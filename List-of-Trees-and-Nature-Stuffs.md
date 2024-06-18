@@ -7,7 +7,7 @@ Symbols
 > * 🔰 = No World Gen
 
 
-
+# ------------------------------
 
 
 ### 🟢 🌐 Agathos

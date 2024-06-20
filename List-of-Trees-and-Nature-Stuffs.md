@@ -11,69 +11,57 @@ Symbols
 
 # Work in progress
 
-The Abundance of Nothing
-Parasite
-Impostor
-Shelter
-Arid
-Another
-Wasteland
-Terres Terria
-Unreturned
- 
-Coconut Tree
-Mangrove
-Fallow
-Citizen of The Shadowland
-Citizen of The Forest
-Cloudy Sky
-Sibling
-Shadow's Hammer
-Double Bow
-Citizen of The Fairytales Forest
-Whisper
-Brown Mushroom
-Wendy
-Coconut Tree
-Aider
- 
-Seal
-Stake
-Broccoli
-Baobab
-Fallen Angle
-Kronos
-Halcyon
-Hansel and Gretel
-Waystone
-The Walking Tree
-Umbrella
-Shape Shifter
-White Fairy
-Catapult
-Catalyst
- 
-Tower of The Forest
-Departure
-Hordes
-Siege
-Shadow of Death
-Dean
-Raiden
-Skyscraper
-The Twin
-Monolith
-Hydra
-Empyrean
-Bonzai
-Redwood
-Escort
-Hands of The Jungle
-Origin
- 
-Sky Island
-Lotus
-Water Lily
+### 🔴 The Abundance of Nothing
+### 🔴 Parasite
+### 🔴 Impostor
+### 🔴 Shelter
+### 🔴 Arid
+### 🔴 Another
+### 🔴 Wasteland
+### 🔴 Terres Terria
+### 🔴 Unreturned
+### 🔴 Coconut Tree
+### 🔴 Mangrove
+### 🔴 Fallow
+### 🔴 Cloudy Sky
+### 🔴 Sibling
+### 🔴 Shadow's Hammer
+### 🔴 Double Bow
+### 🔴 Whisper
+### 🔴 Brown Mushroom
+### 🔴 Coconut Tree
+### 🔴 Seal
+### 🔴 Stake
+### 🔴 Broccoli
+### 🔴 Baobab
+### 🔴 Fallen Angle
+### 🔴 Kronos
+### 🔴 Hansel and Gretel
+### 🔴 Waystone
+### 🔴 Umbrella
+### 🔴 Shape Shifter
+### 🔴 White Fairy
+### 🔴 Catapult
+### 🔴 Catalyst
+### 🔴 Departure
+### 🔴 Hordes
+### 🔴 Siege
+### 🔴 Shadow of Death
+### 🔴 Dean
+### 🔴 Raiden
+### 🔴 Skyscraper
+### 🔴 The Twin
+### 🔴 Monolith
+### 🔴 Hydra
+### 🔴 Empyrean
+### 🔴 Bonzai
+### 🔴 Redwood
+### 🔴 Escort
+### 🔴 Hands of The Jungle
+### 🔴 Origin
+### 🔴 Sky Island (Big)
+### 🔴 Lotus
+### 🔴 Water Lily
 
 # ------------------------------
 

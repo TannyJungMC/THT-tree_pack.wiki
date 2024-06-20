@@ -9,6 +9,91 @@ Symbols
 
 # ------------------------------
 
+# Work in progress
+
+The Abundance of Nothing - All - 50x60x50 / -20
+A2 : Parasite - All - 50x120x50 / -20
+A3 : Impostor - All - 100x170x100 / -20
+A4 : Shelter - All - 10x20x10 / -10
+A5 : Arid - All - 10x40x10 / -15
+A6 : Another - All - 10x50x10 / -15
+A7 : Wasteland - All - 10x20x10 / -10
+A8 : Terres Terria - All - 10x50x10 / -10
+A9 : Unreturned - All - 30x60x30 / -20
+ 
+B1 : Coconut Tree - Beach - 10x20x10 / -10
+B2 : Mangrove - Swampland - 20x40x20 / -10
+B3 : Fallow - Windswept Hills - 5x20x5 / -4
+B4 : Citizen of The Shadowland - Dark Forest - 20x90x20 / -10
+B5 : Citizen of The Forest - Forest - 15x60x15 / -15
+B6 : Cloudy Sky - Old Growth Birch Forest - 10x80x10 / -20
+B7 : Sibling - Savanna Plateau - 15x30x15 / -7
+B8 : Shadow's Hammer - Dark Forest - 10x45x10 / -10
+B9 : Double Bow - Jungle Forest - 10x20x10 / -7
+B10 : Citizen of The Fairytales Forest - Birch Forest - 15x130x15 / -30
+B11 : Whisper - Swampland - 15x70x15 / -10
+B12 : Brown Mushroom - Mushroom Fields - 11x20x11 / -7
+B13 : Wendy - Taiga Forest - 10x60x10 / -15
+B14 : Coconut Tree - Beach - 10x20x10 / -7
+B15 : Aider - Birch Forest - 10x30x10 / -7
+ 
+C1 : Seal - Forest - 30x60x30 / -25
+C2 : Stake - Birch Forest - 20x50x20 / -15
+C3 : Broccoli - Mushroom Fields - 60x70x60 / -20
+C4 : Baobab - Wooded Badlands - 50x100x50 / -30
+C5 : Fallen Angle - Wooded Badlands - 50x60x50 / -20
+C6 : Kronos - Swamp - 50x80x50 / -20
+C7 : Halcyon - Plains - 50x50x50 / -10
+C8 : Hansel and Gretel - Mushroom Fields / 40x100x40 / -20
+C9 : Waystone - Savanna - 50x100x50 / -30
+C10 : The Walking Tree - Savanna - 70x80x70 / -20
+C11 : Umbrella - Dark Forest - 50x100x50 / -20
+C12 : Shape Shifter - Mushroom Fields - 50x150x50 / -20
+C13 : White Fairy - Birch Forest - 40x140x40 / -30
+C14 : Catapult - Mushroom Fields - 80x120x80 / -20
+C15 : Catalyst - Plains - 50x50x50 / -10
+ 
+D1  : Tower of The Forest - Forest - 50x200x50 / -50
+D2 : Departure - Beach - 70x100x100 / -20
+D3 : Hordes - Old Growth Pine Taiga - 100x120x100 / -30
+D4 : Siege - Swamp - 100x150x100 / -20
+D5 : Shadow of Death - Mushroom Fields - 200x200x200 / -20
+D6 : Dean - Forest - 70x90x70 / -35
+D7 : Raiden - Jungle Forest - 50x100x50 / -40
+D8 : Skyscraper - Jungle Forest - 100x200x100 / -40
+D9 : The Twin - Savanna - 100x200x500 / -50
+D10 : Monolith - Desert - 175x200x175 / -50
+D11 : Hydra - Warm Ocean - 500x200x500 / -50
+D12 : Empyrean - End Highlands - 80x200x80 / -20
+D13 : Bonzai - Old Growth Birch Forest - 50x200x50 / -30
+D14 : Redwood - Old Growth Spruce Taiga - 50x200x50 / -30
+D15 : Escort - Plains - 140x150x140 / -20
+D16 : Hands of The Jungle - Jungle Edge - 100x100x100 / -25
+D17 : Origin - Swamp - 300x200x300 / -20
+ 
+E1 : Stone Spike - Deep Ocean - 10x20x20 / -7
+E2 : Glowstone - Mushroom Fields - 1x1x1 / +1
+E3 : Sea Lantern - Mushroom Fields - 1x1x1 / +1
+E4 : Sky Island - Dark Forest - 50x100x150 / +70
+E5 : Stone Spike - Deep Ocean - 100x200x100 / -40
+E6 : Stone Spike - Deep Ocean - 200x200x100 / -40
+E7 : Stone Spike - Deep Ocean - 200x100x100 / -40
+E8 : Lotus - Swamp - 30x50x30 / -20
+E9 : Ice Spike - Ice Spikes - 50x200x50 / -50
+E10 : Ice Spike - Ice Spikes - 20x100x20 / -20
+E11 : Ice Spike - Ice Spikes - 30x200x30 / -20
+E12 : Sky Island - Dark Forest - 50x70x50 / +90
+E13 : Water Lily - Swamp - 15x15x15 / -11
+E14 : Sky Island - Dark Forest - 20x9x20 / +90
+E15 : Glowing Mushroom - Mushroom Fields - 1x2x1 / +1
+
+# ------------------------------
+
+# Here is new trees
+
+
+
+
 
 ### 🟢 🌐 Agathos
 ### 🟢 🌐 Aider

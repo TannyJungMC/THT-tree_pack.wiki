@@ -28,16 +28,23 @@ Shortcuts
 
 
 
-### 🔴 Bamboo Jungle
+### 🟡 Bamboo Jungle
+> * **Theme Name** : ?
+> * **Species** : Departure
+
+![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/5e407f0d-4496-4ecd-93a9-2cccba2ab97e)
+
+
+
 ### 🔴 Basalt Deltas
 
 
 
-### 🟡 Beach
+### 🟢 Beach
 > * **Theme Name** : Voyagers
-> * **Species** : Rock
+> * **Species** : Rock, Coconut Tree
 
-![2024-05-27_19 27 18](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/a732f514-be7e-449d-9fca-1323acb5087e)
+![2024-06-21_17 01 02](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/4207017f-de72-4bae-befd-2500ec7e22bb)
 
 
 

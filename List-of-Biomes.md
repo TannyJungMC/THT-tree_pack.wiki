@@ -1,5 +1,5 @@
 Symbols
-> * ⚫ = Not Supported (like void biome, update for what...)
+> * ⚫ = Not Supported (like cave and nether biomes)
 > * 🔴 = Not Update Yet
 > * 🟡 = Work in Progress
 > * 🟢 = Supported
@@ -36,7 +36,7 @@ Shortcuts
 
 
 
-### 🔴 Basalt Deltas
+### ⚫ Basalt Deltas
 
 
 
@@ -94,7 +94,7 @@ Shortcuts
 
 
 
-### 🔴 Dripstone Caves
+### ⚫ Dripstone Caves
 ### 🔴 End Barrens
 ### 🔴 End Highlands
 > * **Theme Name** : The Empyrean
@@ -162,7 +162,7 @@ Shortcuts
 
 
 ### 🔴 Mushroom Fields
-### 🔴 Nether Wastes
+### ⚫ Nether Wastes
 ### 🔴 Ocean
 
 
@@ -244,7 +244,7 @@ Shortcuts
 
 
 
-### 🔴 Soul Sand Valley
+### ⚫ Soul Sand Valley
 
 
 
@@ -287,7 +287,7 @@ Shortcuts
 
 
 ### 🔴 The End
-### 🔴 The Void
+### ⚫ The Void
 
 
 

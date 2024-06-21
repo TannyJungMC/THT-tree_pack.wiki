@@ -42,9 +42,9 @@ Shortcuts
 
 ### 🟢 Beach
 > * **Theme Name** : Voyagers
-> * **Species** : Rock, Coconut Tree
+> * **Species** : Rock / Coconut Tree
 
-![2024-06-21_17 01 02](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/4207017f-de72-4bae-befd-2500ec7e22bb)
+![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/f63cd8b5-0284-4cae-a1b1-1ac7b72ac830)
 
 
 

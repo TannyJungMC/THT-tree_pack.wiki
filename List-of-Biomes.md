@@ -208,7 +208,7 @@ Shortcuts
 
 
 ### 🟢 Savanna
-> * **Theme Name** : Far land
+> * **Theme Name** : Falanda
 > * **Species** : The Walking Tree
 
 ![2024-06-12_20 25 08](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/d2bceee3-f273-4d41-8ffc-f0b7c1468521)

@@ -363,7 +363,7 @@ Shortcuts
 
 
 ### 🟢 Marsh
-> * **Theme Name** : Blue Light of The Swamp
+> * **Theme Name** : Blue Lights of The Swamp
 > * **Species** : Old Witch
 
 ![2024-05-23_04 25 13](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/fcf1f76b-bb7b-4a9a-91d3-f0158717c594)

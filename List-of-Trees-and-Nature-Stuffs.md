@@ -82,7 +82,7 @@ Symbols
 ### 🟢 🌐 Bad Omen
 
 ### 🟢 🌐 Beanstalk
-![2024-06-18_17 17 39](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/6acea7e5-c10f-4755-b871-3bc98410897b)
+![2024-07-14_23 41 40](https://github.com/user-attachments/assets/7435215f-c40c-4ba8-ab50-936ad47c5bfb)
 
 ### 🟢 🌐 Beekeeper
 ![2024-06-18_17 22 26](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9fd61277-ecf6-4a5b-ada9-ed69fa5336d5)

@@ -21,7 +21,7 @@ Symbols
 
 
 ### 🟢 🌐 Agathos
-![2024-07-24_15 15 14](https://github.com/user-attachments/assets/68ac136b-c6d0-425b-92ab-2f3b91864eff)
+![2024-07-24_19 55 55](https://github.com/user-attachments/assets/07c8945b-fa1c-40c1-9a13-70009b43aad3)
 
 ### 🟢 🌐 Aider
 ![2024-07-15_14 19 53](https://github.com/user-attachments/assets/eacd36cd-bfca-4a6d-8a48-e32d2174f28d)

@@ -24,7 +24,7 @@ Symbols
 ![2024-07-24_19 55 55](https://github.com/user-attachments/assets/07c8945b-fa1c-40c1-9a13-70009b43aad3)
 
 ### 🟢 🌐 Aider
-![2024-07-15_14 19 53](https://github.com/user-attachments/assets/eacd36cd-bfca-4a6d-8a48-e32d2174f28d)
+![2024-07-24_19 55 55](https://github.com/user-attachments/assets/dd6c5e03-2995-4c32-b5cc-f5a49d1e853d)
 
 ### 🟢 🌐 Alpha Oak (Biome O'Plenty)
 

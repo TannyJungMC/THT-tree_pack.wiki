@@ -10,7 +10,7 @@ Symbols
 # ------------------------------
 # From Old Versions (Structures)
 
-🔴 The Abundance of Nothing🔴 Parasite🔴 Impostor🔴 Shelter🔴 Arid🔴 Another🔴 Wasteland🔴 Terres Terria🔴 Unreturned🔴 Coconut Tree🔴 Mangrove🔴 Fallow🔴 Cloudy Sky🔴 Sibling🔴 Shadow's Hammer🔴 Double Bow🔴 Whisper🔴 Brown Mushroom🔴 Coconut Tree🔴 Seal🔴 Stake🔴 Broccoli🔴 Baobab🔴 Fallen Angle🔴 Kronos🔴 Hansel and Gretel🔴 Waystone🔴 Umbrella🔴 Shape Shifter🔴 White Fairy🔴 Catapult🔴 Catalyst🔴 Departure🔴 Hordes🔴 Siege🔴 Shadow of Death🔴 Dean🔴 Raiden🔴 Skyscraper🔴 The Twin🔴 Monolith🔴 Hydra🔴 Empyrean🔴 Bonzai🔴 Redwood🔴 Escort🔴 Hands of The Jungle🔴 Origin🔴 Sky Island (Big)🔴 Lotus🔴 Water Lily
+🔴 The Abundance of Nothing 🔴 Parasite 🔴 Impostor 🔴 Shelter 🔴 Arid 🔴 Another 🔴 Wasteland 🔴 Terres Terria 🔴 Unreturned 🔴 Mangrove 🔴 Fallow 🔴 Cloudy Sky 🔴 Sibling 🔴 Shadow's Hammer 🔴 Double Bow 🔴 Whisper 🔴 Brown Mushroom 🔴 Seal 🔴 Stake 🔴 Broccoli 🔴 Baobab 🔴 Fallen Angle 🔴 Kronos 🔴 Hansel and Gretel 🔴 Waystone 🔴 Umbrella 🔴 Shape Shifter 🔴 Catapult 🔴 Catalyst 🔴 Hordes 🔴 Siege 🔴 Shadow of Death 🔴 Dean 🔴 Raiden 🔴 Skyscraper 🔴 The Twin 🔴 Monolith 🔴 Hydra 🔴 Empyrean 🔴 Bonzai 🔴 Redwood 🔴 Escort 🔴 Hands of The Jungle 🔴 Origin 🔴 Sky Island (Big) 🔴 Lotus 🔴 Water Lily
 
 # ------------------------------
 # WIP
@@ -21,7 +21,7 @@ Symbols
 
 
 ### 🟢 🌐 Agathos
-![2024-07-15_14 18 00](https://github.com/user-attachments/assets/a5b134ed-67a7-48d8-b0f1-521d3ab88ba6)
+![2024-07-24_15 15 14](https://github.com/user-attachments/assets/68ac136b-c6d0-425b-92ab-2f3b91864eff)
 
 ### 🟢 🌐 Aider
 ![2024-07-15_14 19 53](https://github.com/user-attachments/assets/eacd36cd-bfca-4a6d-8a48-e32d2174f28d)

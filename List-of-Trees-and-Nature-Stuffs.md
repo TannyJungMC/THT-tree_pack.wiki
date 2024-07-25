@@ -21,10 +21,10 @@ Symbols
 
 
 ### 🟢 🌐 Agathos
-![2024-07-24_20 05 12](https://github.com/user-attachments/assets/b4669b23-294c-4cd5-9ea3-021d7756aa6e)
+![2024-07-25_14 24 30](https://github.com/user-attachments/assets/3b2ae334-9b60-4e16-b06c-13e090d77752)
 
 ### 🟢 🌐 Aider
-![2024-07-24_19 55 55](https://github.com/user-attachments/assets/dd6c5e03-2995-4c32-b5cc-f5a49d1e853d)
+![2024-07-25_14 26 37](https://github.com/user-attachments/assets/03bb593f-b2b4-4231-b593-2b8c86ed7c78)
 
 ### 🟢 🌐 Alpha Oak (Biome O'Plenty)
 

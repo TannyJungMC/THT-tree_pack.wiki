@@ -51,6 +51,11 @@ Symbols
 ### 🟢 🔰 Christmas Tree
 ![2024-07-25_14 31 08](https://github.com/user-attachments/assets/a4486f23-9871-4518-ad00-111896cf1f03)
 
+### 🟢 🌐 Coconut Tree
+![2024-07-25_14 46 04](https://github.com/user-attachments/assets/bc3940e2-3b26-4336-8230-9ae41f74a918)
+
+### 🟢 🌐 Departure
+
 ### 🟢 🌐 Falcon
 ![2024-06-18_17 31 56](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/cddc2cb9-54a8-471d-8914-b34a536f77b3)
 

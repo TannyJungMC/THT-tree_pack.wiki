@@ -46,7 +46,7 @@ Symbols
 ### 🟢 🌐 Beta Oak (Biome O'Plenty)
 
 ### 🟢 🌐 Bush
-![2024-07-25_14 29 38](https://github.com/user-attachments/assets/dabd81b0-a7ed-4e51-a567-0dc3ebfc5968)
+![2024-07-25_16 05 46](https://github.com/user-attachments/assets/2e133eb4-c32f-4e39-b9e1-5ffc489884b4)
 
 ### 🟢 🔰 Christmas Tree
 ![2024-07-25_14 31 08](https://github.com/user-attachments/assets/a4486f23-9871-4518-ad00-111896cf1f03)

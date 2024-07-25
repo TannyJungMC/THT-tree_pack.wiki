@@ -21,10 +21,10 @@ Symbols
 
 
 ### 🟢 🌐 Agathos
-![2024-07-25_14 24 30](https://github.com/user-attachments/assets/3b2ae334-9b60-4e16-b06c-13e090d77752)
+![2024-07-25_15 49 00](https://github.com/user-attachments/assets/173b68f0-72b2-4808-8aa4-983792bc91c2)
 
 ### 🟢 🌐 Aider
-![2024-07-25_14 26 37](https://github.com/user-attachments/assets/03bb593f-b2b4-4231-b593-2b8c86ed7c78)
+![2024-07-25_15 50 53](https://github.com/user-attachments/assets/7bd3a976-0e15-45e3-a5c3-b36041b8197b)
 
 ### 🟢 🌐 Alpha Oak (Biome O'Plenty)
 
@@ -41,7 +41,7 @@ Symbols
 ![2024-07-15_14 26 27](https://github.com/user-attachments/assets/599141ab-8e72-4fca-a24b-a538cefdd79d)
 
 ### 🟢 🌐 Beekeeper
-![2024-07-15_16 35 44](https://github.com/user-attachments/assets/893ede98-a12a-43d3-875d-c6e06742c799)
+![2024-07-25_15 58 42](https://github.com/user-attachments/assets/3d4eecf2-ca8a-48da-847a-c527d0394099)
 
 ### 🟢 🌐 Beta Oak (Biome O'Plenty)
 

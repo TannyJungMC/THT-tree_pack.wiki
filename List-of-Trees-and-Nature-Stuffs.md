@@ -46,10 +46,10 @@ Symbols
 ### 🟢 🌐 Beta Oak (Biome O'Plenty)
 
 ### 🟢 🌐 Bush
-![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/0dde6748-d939-4136-95b1-2bfb6bbddf9d)
+![2024-07-25_14 29 38](https://github.com/user-attachments/assets/dabd81b0-a7ed-4e51-a567-0dc3ebfc5968)
 
 ### 🟢 🔰 Christmas Tree
-![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/b1f8b367-b4e6-4599-8cd2-95e48b10d74c)
+![2024-07-25_14 31 08](https://github.com/user-attachments/assets/a4486f23-9871-4518-ad00-111896cf1f03)
 
 ### 🟢 🌐 Falcon
 ![2024-06-18_17 31 56](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/cddc2cb9-54a8-471d-8914-b34a536f77b3)

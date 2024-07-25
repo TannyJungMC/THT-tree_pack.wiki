@@ -49,7 +49,7 @@ Symbols
 ![2024-07-25_16 05 46](https://github.com/user-attachments/assets/2e133eb4-c32f-4e39-b9e1-5ffc489884b4)
 
 ### 🟢 🔰 Christmas Tree
-![2024-07-25_14 31 08](https://github.com/user-attachments/assets/a4486f23-9871-4518-ad00-111896cf1f03)
+![2024-07-25_16 49 42](https://github.com/user-attachments/assets/e292abd0-a455-4ef1-8f62-dcd3d61e616b)
 
 ### 🟢 🌐 Coconut Tree
 ![2024-07-25_14 46 04](https://github.com/user-attachments/assets/bc3940e2-3b26-4336-8230-9ae41f74a918)

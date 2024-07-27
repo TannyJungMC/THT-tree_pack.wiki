@@ -39,7 +39,7 @@ Symbols
 ![2024-07-15_14 23 30](https://github.com/user-attachments/assets/9141643c-a8e8-48d5-8e96-506fe356b390)
 
 ### 🟢 🌐 Bad Omen
-> From story told by many villages near the sea. Many people who see these stone, water accidents will happen to them. From some scientist's theory, they will see these some as monster shapes when at night, causing panic and the ship will be damaged because of shallow water.
+> From story told by many villages near the sea. Many people who see these stone, water accidents will happen to them. From some scientist's theory, they will see these stone as monster shapes at night, causing panic and the ship will be damaged because of shallow water.
 
 ![2024-07-15_14 25 06](https://github.com/user-attachments/assets/b892b1fd-ce18-449b-a805-e36ded43f2f4)
 

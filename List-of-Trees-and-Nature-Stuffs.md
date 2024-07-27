@@ -21,7 +21,8 @@ Symbols
 
 
 ### 🟢 🌐 Agathos
-> This is tree description
+> Named from its pure whiteness, like angels.
+
 ![2024-07-25_15 49 00](https://github.com/user-attachments/assets/173b68f0-72b2-4808-8aa4-983792bc91c2)
 
 ### 🟢 🌐 Aider

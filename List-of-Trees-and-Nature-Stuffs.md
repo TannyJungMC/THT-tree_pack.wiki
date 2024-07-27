@@ -34,15 +34,21 @@ Symbols
 ![2024-07-15_14 22 00](https://github.com/user-attachments/assets/c10fec1e-0028-493e-a34a-3b3eaba99f81)
 
 ### 🟢 🔰 Art of Vines
+> It's nature art
+
 ![2024-07-15_14 23 30](https://github.com/user-attachments/assets/9141643c-a8e8-48d5-8e96-506fe356b390)
 
 ### 🟢 🌐 Bad Omen
+> From story told by many villages near the sea. Many people who see these stone, an accident will happen to them.
+
 ![2024-07-15_14 25 06](https://github.com/user-attachments/assets/b892b1fd-ce18-449b-a805-e36ded43f2f4)
 
 ### 🟢 🌐 Beanstalk
 ![2024-07-15_14 26 27](https://github.com/user-attachments/assets/599141ab-8e72-4fca-a24b-a538cefdd79d)
 
 ### 🟢 🌐 Beekeeper
+> Named from it special ability to grow flowers around and become nest for bees
+
 ![2024-07-25_15 58 42](https://github.com/user-attachments/assets/3d4eecf2-ca8a-48da-847a-c527d0394099)
 
 ### 🟢 🌐 Beta Oak (Biome O'Plenty)

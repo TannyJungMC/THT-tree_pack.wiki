@@ -35,7 +35,7 @@ Shortcuts
 ### ⚫ Basalt Deltas
 
 ### 🟢 Beach
-**Species** : Rock / Coconut Tree
+> **Species** : Rock / Coconut Tree
 
 ![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/65a9f39d-47c0-4f12-9703-d973f22d90ca)
 

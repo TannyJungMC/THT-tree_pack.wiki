@@ -21,10 +21,7 @@ Shortcuts
 
 
 ### 🟢 Badlands
-> * **Theme Name** : Solar Apocalypse
-> * **Species** : Terra Spike
->
-> Land of drought, hard to travel through so we don't use it for path between cities. But it's full of gold, many mining companies work in this area.
+> Another name is "Solar Apocalypse". The land of drought, hard to travel through so we don't use it for path between cities. But it's full of gold, many mining companies work in this area.
 
 ![media](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9f431004-11a9-4f15-9422-1a020bd4f8ef)
 

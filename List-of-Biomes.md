@@ -23,6 +23,8 @@ Shortcuts
 ### 🟢 Badlands
 > * **Theme Name** : Solar Apocalypse
 > * **Species** : Terra Spike
+>
+> Land of drought. Hard to travel through.
 
 ![media](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9f431004-11a9-4f15-9422-1a020bd4f8ef)
 

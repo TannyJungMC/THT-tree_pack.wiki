@@ -29,11 +29,8 @@ Shortcuts
 
 
 
-### 🟡 Bamboo Jungle
-> * **Theme Name** : ?
-> * **Species** : Departure
-> 
-> ?
+### 🟢 Bamboo Jungle
+> **Species** : Departure
 
 ![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/5e407f0d-4496-4ecd-93a9-2cccba2ab97e)
 
@@ -44,10 +41,9 @@ Shortcuts
 
 
 ### 🟢 Beach
-> * **Theme Name** : Voyagers
-> * **Species** : Rock / Coconut Tree
+> Another name is "Voyagers"
 > 
-> ?
+> **Species** : Rock / Coconut Tree
 
 ![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/65a9f39d-47c0-4f12-9703-d973f22d90ca)
 
@@ -57,6 +53,8 @@ Shortcuts
 
 ### 🟢 Birch Forest
 > Another name is "The Secret City". Named from the old tale story about angel city. Can be found "Agathos" tree in this forest, named from its pure whiteness like pure goodness.
+>
+> **Species** : Agathos
 
 ![2024-05-28_03 43 42](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/ea143d7c-7e5b-432a-8e4f-4fbfd037b6be)
 
@@ -70,10 +68,8 @@ Shortcuts
 
 
 ### 🟡 Dark Forest
-> * **Theme Name** : Shadowland & Aetherland
-> * **Species** : Tower of The Forest
-> 
-> ?
+> Another name is "Shadowland & Aetherland"
+> **Species** : Tower of The Forest
 
 ![2024-05-29_04 21 01](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/7a8ac519-7a3f-4e75-b375-4bc53c47b5f8)
 

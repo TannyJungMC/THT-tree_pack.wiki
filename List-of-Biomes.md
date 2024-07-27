@@ -54,7 +54,7 @@ Shortcuts
 
 
 ### 🟢 Birch Forest
-> Another name is "The Secret City", named from the old tale story about angel city. Can found "Agathos" tree in this forest, named from its pure whiteness like pure goodness.
+> Another name is "The Secret City". Named from the old tale story about angel city. Can be found "Agathos" tree in this forest, named from its pure whiteness like pure goodness.
 
 ![2024-05-28_03 43 42](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/ea143d7c-7e5b-432a-8e4f-4fbfd037b6be)
 

@@ -58,48 +58,22 @@ Symbols
 ![2024-07-25_17 40 21](https://github.com/user-attachments/assets/046a7329-344f-4156-9083-fbf90a8a9a32)
 
 ### 🟢 🌐 Falcon
-![2024-06-18_17 31 56](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/cddc2cb9-54a8-471d-8914-b34a536f77b3)
-
 ### 🟢 🌐 Halcyon
-![2024-06-18_17 28 43](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/a23c2b3a-d1f9-4847-a980-60c2a4fa99b8)
-
 ### 🟢 🌐 Ice Spike
-
 ### 🟢 🌐 Legion
-![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/08642a6e-236e-4f77-afa5-d67b41a3fee5)
-
 ### 🟢 🌐 Malus Domestica
-![2024-06-18_18 05 52](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9702bb7d-b445-471c-bffd-d1caf319a9c7)
-
 ### 🟢 🌐 Old Witch
-![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/d29dec69-6874-4081-b86c-781bb2d44b0c)
-
 ### 🟢 🌐 Pumpkin
-![2024-06-18_18 06 53](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/a7eb46f7-ed6f-430a-aa7f-55b8799ebf9e)
-
 ### 🟢 🌐 Rock
 ### 🟢 🌐 Rock (Mossy)
-
 ### 🟢 🌐 Rust
-![2024-06-18_17 39 19](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/5e0b1018-82f3-4c2f-8042-2abd0e982571)
-
 ### 🟢 🌐 Sky Island (Chain)
-![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/73119986-3c31-4980-9765-4d844eb753f2)
-
 ### 🟢 🌐 Snow White
-![2024-06-18_18 12 54](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/65843104-d489-44ab-b4c2-0811eac0c595)
-
 ### 🟢 🌐 Snowland
-![2024-06-18_18 13 17](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/e20818ad-f676-4037-a73f-11d26524f53d)
-
 ### 🟢 🌐 Stone Spike
 ### 🟢 🌐 Terra Spike
 ### 🟢 🌐 The Aspirant
 ### 🟡 🌐 The Walking Tree
 ### 🟢 🌐 Tower of The Forest
-
 ### 🟢 🌐 Wendy
-![2024-06-18_18 28 51](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/5b7e079b-a32f-474f-8b87-8f6cc36672fd)
-
 ### 🟢 🌐 Yokai
-![image](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/1785e565-7a41-4dbd-8237-36a35a51332c)

@@ -24,7 +24,7 @@ Shortcuts
 > * **Theme Name** : Solar Apocalypse
 > * **Species** : Terra Spike
 >
-> Land of drought. Hard to travel through.
+> Land of drought, hard to travel through so we don't use it for path between cities. But it's full of gold, many mining companies work in this area.
 
 ![media](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/9f431004-11a9-4f15-9422-1a020bd4f8ef)
 
@@ -57,10 +57,7 @@ Shortcuts
 
 
 ### 🟢 Birch Forest
-> * **Theme Name** : ?
-> * **Species** : Agathos
-> 
-> ?
+> Another name is "The Secret City", named from the old tale story about angel city. Can found "Agathos" tree in this forest, named from its pure whiteness like pure goodness.
 
 ![2024-05-28_03 43 42](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/ea143d7c-7e5b-432a-8e4f-4fbfd037b6be)
 
@@ -307,10 +304,7 @@ Shortcuts
 
 
 ### 🟢 Stony Shore
-> * **Theme Name** : The Ship Graveyard
-> * **Species** : Bad Omen
-> 
-> ?
+> Another name is "The Ship Graveyard". From story told by many villages near the sea. Many people who see these stone, water accidents will happen to them. People called these stone "Bad Omen". But from some scientist's theory, these is just stone. People will see these stone as monster shapes at night, causing panic and the ship will be damaged because of shallow water.
 
 ![2024-06-16_23 57 29](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/c61c888b-1599-40f9-bb97-33e668a94347)
 

@@ -199,6 +199,8 @@ Shortcuts
 
 ### 🟢 Stony Shore
 > Another name is "The Ship Graveyard". From story told by many villages near the sea. Many people who see these stone, water accidents will happen to them. People called these stone "Bad Omen". But from some scientist's theory, these is just stone. People will see these stone as monster shapes at night, causing panic and the ship will be damaged because of shallow water.
+> 
+> **Species** : Bad Omen
 
 ![2024-06-16_23 57 29](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/c61c888b-1599-40f9-bb97-33e668a94347)
 

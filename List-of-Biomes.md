@@ -63,7 +63,7 @@ Shortcuts
 ### 🔴 Deep Lukewarm Ocean
 
 ### 🟢 Deep Ocean
-> Another name is "God's Destruction". Named from some religions. Humans waged war against the gods at sea, to become gods themselves.
+> Another name is "God's Destruction". Named from some religions. Humans waged war against the gods at the sea, to become gods themselves.
 > 
 > **Species** : Stone Spike
 

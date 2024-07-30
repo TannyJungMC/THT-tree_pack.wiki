@@ -61,7 +61,11 @@ Symbols
 ![2024-07-30_15 07 49](https://github.com/user-attachments/assets/a6b5ddf2-f002-4a8e-ab62-927251a3b4da)
 
 ### 🟢 🌐 Halcyon
+![2024-07-30_15 39 20](https://github.com/user-attachments/assets/89ec21ab-cff0-4a20-82cc-19d17fd238c5)
+
 ### 🟢 🌐 Ice Spike
+![2024-07-30_15 36 30](https://github.com/user-attachments/assets/9cfc3b34-6b1e-4f96-8396-2263562b53c0)
+
 ### 🟢 🌐 Legion
 ### 🟢 🌐 Malus Domestica
 ### 🟢 🌐 Old Witch

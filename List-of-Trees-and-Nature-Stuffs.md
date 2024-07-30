@@ -58,7 +58,7 @@ Symbols
 ![2024-07-25_17 40 21](https://github.com/user-attachments/assets/046a7329-344f-4156-9083-fbf90a8a9a32)
 
 ### 🟢 🌐 Falcon
-![2024-07-28_15 28 28](https://github.com/user-attachments/assets/c33e00d5-eca3-4418-85ae-ea75d0c1c5be)
+![2024-07-30_15 07 49](https://github.com/user-attachments/assets/a6b5ddf2-f002-4a8e-ab62-927251a3b4da)
 
 ### 🟢 🌐 Halcyon
 ### 🟢 🌐 Ice Spike

@@ -67,6 +67,8 @@ Symbols
 ![2024-07-30_15 36 30](https://github.com/user-attachments/assets/9cfc3b34-6b1e-4f96-8396-2263562b53c0)
 
 ### 🟢 🌐 Legion
+![2024-07-30_23 00 48](https://github.com/user-attachments/assets/7a913542-c448-4d9e-822b-56b6e6f00f24)
+
 ### 🟢 🌐 Malus Domestica
 ### 🟢 🌐 Old Witch
 ### 🟢 🌐 Pumpkin

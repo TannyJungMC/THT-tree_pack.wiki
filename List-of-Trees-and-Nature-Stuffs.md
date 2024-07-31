@@ -73,6 +73,8 @@ Symbols
 ![2024-07-31_13 45 31](https://github.com/user-attachments/assets/a0b3ae08-b429-4e81-ae93-a5a5b349d3aa)
 
 ### 🟢 🌐 Old Witch
+![2024-07-31_13 58 44](https://github.com/user-attachments/assets/19e913df-6beb-4e5a-b3a0-0237f776a36f)
+
 ### 🟢 🌐 Pumpkin
 ### 🟢 🌐 Rock
 ### 🟢 🌐 Rock (Mossy)

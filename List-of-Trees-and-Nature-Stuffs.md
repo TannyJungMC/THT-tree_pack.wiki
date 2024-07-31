@@ -27,6 +27,7 @@ Symbols
 ![2024-07-25_15 50 53](https://github.com/user-attachments/assets/7bd3a976-0e15-45e3-a5c3-b36041b8197b)
 
 ### 🟢 🌐 Alpha Oak (Biome O'Plenty)
+![2024-07-31_14 31 12](https://github.com/user-attachments/assets/c9ec6bd5-57f5-477c-a754-01fd8e662560)
 
 ### 🟢 🌐 Amathyst Spike
 ![2024-07-15_14 22 00](https://github.com/user-attachments/assets/c10fec1e-0028-493e-a34a-3b3eaba99f81)
@@ -44,6 +45,7 @@ Symbols
 ![2024-07-25_15 58 42](https://github.com/user-attachments/assets/3d4eecf2-ca8a-48da-847a-c527d0394099)
 
 ### 🟢 🌐 Beta Oak (Biome O'Plenty)
+![2024-07-31_14 28 03](https://github.com/user-attachments/assets/4a575fd9-5656-4457-a6b4-545e1d2bff24)
 
 ### 🟢 🌐 Bush
 ![2024-07-25_16 05 46](https://github.com/user-attachments/assets/2e133eb4-c32f-4e39-b9e1-5ffc489884b4)
@@ -76,6 +78,8 @@ Symbols
 ![2024-07-31_13 58 44](https://github.com/user-attachments/assets/19e913df-6beb-4e5a-b3a0-0237f776a36f)
 
 ### 🟢 🌐 Pumpkin
+![2024-07-31_14 22 40](https://github.com/user-attachments/assets/0134adce-4412-4551-8b95-419f038bd430)
+
 ### 🟢 🌐 Rock
 ### 🟢 🌐 Rock (Mossy)
 ### 🟢 🌐 Rust

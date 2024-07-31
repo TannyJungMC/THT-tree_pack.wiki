@@ -70,6 +70,8 @@ Symbols
 ![2024-07-30_23 00 48](https://github.com/user-attachments/assets/7a913542-c448-4d9e-822b-56b6e6f00f24)
 
 ### 🟢 🌐 Malus Domestica
+![2024-07-31_13 45 31](https://github.com/user-attachments/assets/a0b3ae08-b429-4e81-ae93-a5a5b349d3aa)
+
 ### 🟢 🌐 Old Witch
 ### 🟢 🌐 Pumpkin
 ### 🟢 🌐 Rock

@@ -81,7 +81,11 @@ Symbols
 ![2024-07-31_14 22 40](https://github.com/user-attachments/assets/0134adce-4412-4551-8b95-419f038bd430)
 
 ### 🟢 🌐 Rock
+![2024-07-31_19 24 35](https://github.com/user-attachments/assets/a9422a77-6a0d-434c-991f-8430dd68cd8a)
+
 ### 🟢 🌐 Rock (Mossy)
+![2024-07-31_20 26 42](https://github.com/user-attachments/assets/a465f6f1-2f1f-4999-a805-2fba83e0bfc0)
+
 ### 🟢 🌐 Rust
 ### 🟢 🌐 Sky Island (Chain)
 ### 🟢 🌐 Snow White

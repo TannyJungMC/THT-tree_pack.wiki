@@ -26,7 +26,7 @@ Symbols
 ### 🟢 🌐 Aider
 ![2024-07-25_15 50 53](https://github.com/user-attachments/assets/7bd3a976-0e15-45e3-a5c3-b36041b8197b)
 
-### 🟢 🌐 Alpha Oak (BOP)
+### 🟢 🌐 Alpha Oak - Biome O'Plenty
 ![2024-07-31_14 31 12](https://github.com/user-attachments/assets/c9ec6bd5-57f5-477c-a754-01fd8e662560)
 
 ### 🟢 🌐 Amathyst Spike
@@ -44,7 +44,7 @@ Symbols
 ### 🟢 🌐 Beekeeper
 ![2024-07-25_15 58 42](https://github.com/user-attachments/assets/3d4eecf2-ca8a-48da-847a-c527d0394099)
 
-### 🟢 🌐 Beta Oak (BOP)
+### 🟢 🌐 Beta Oak - Biome O'Plenty
 ![2024-07-31_14 28 03](https://github.com/user-attachments/assets/4a575fd9-5656-4457-a6b4-545e1d2bff24)
 
 ### 🟢 🌐 Bush

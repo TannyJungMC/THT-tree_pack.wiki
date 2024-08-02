@@ -87,6 +87,8 @@ Symbols
 ![2024-07-31_20 26 42](https://github.com/user-attachments/assets/a465f6f1-2f1f-4999-a805-2fba83e0bfc0)
 
 ### 🟢 🌐 Rust
+![2024-08-02_21 07 52](https://github.com/user-attachments/assets/539e38cf-43fd-4b31-9c54-de8629d84018)
+
 ### 🟢 🌐 Sky Island (Chain)
 ### 🟢 🌐 Snow White
 ### 🟢 🌐 Snowland

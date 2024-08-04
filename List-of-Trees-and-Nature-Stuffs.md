@@ -108,4 +108,6 @@ Symbols
 ### 🟡 🌐 The Walking Tree
 ### 🟢 🌐 Tower of The Forest
 ### 🟢 🌐 Wendy
+![2024-08-04_22 17 15](https://github.com/user-attachments/assets/69176cbe-914a-40d1-a2e6-de3623868f97)
+
 ### 🟢 🌐 Yokai

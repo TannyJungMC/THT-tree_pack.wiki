@@ -29,9 +29,6 @@ Symbols
 ### 🟢 🌐 Alpha Oak - Biome O'Plenty
 ![2024-07-31_14 31 12](https://github.com/user-attachments/assets/c9ec6bd5-57f5-477c-a754-01fd8e662560)
 
-### 🟢 🌐 Amathyst Spike
-![2024-07-15_14 22 00](https://github.com/user-attachments/assets/c10fec1e-0028-493e-a34a-3b3eaba99f81)
-
 ### 🟢 🔰 Art of Vines
 ![2024-07-15_14 23 30](https://github.com/user-attachments/assets/9141643c-a8e8-48d5-8e96-506fe356b390)
 
@@ -65,9 +62,6 @@ Symbols
 ### 🟢 🌐 Halcyon
 ![2024-07-30_15 39 20](https://github.com/user-attachments/assets/89ec21ab-cff0-4a20-82cc-19d17fd238c5)
 
-### 🟢 🌐 Ice Spike
-![2024-07-30_15 36 30](https://github.com/user-attachments/assets/9cfc3b34-6b1e-4f96-8396-2263562b53c0)
-
 ### 🟢 🌐 Legion
 ![2024-07-30_23 00 48](https://github.com/user-attachments/assets/7a913542-c448-4d9e-822b-56b6e6f00f24)
 
@@ -96,10 +90,20 @@ Symbols
 ![2024-08-04_21 29 02](https://github.com/user-attachments/assets/e2f6ce20-e3d7-4dfd-ac1b-1e0e83f4c12e)
 
 ### 🟢 🌐 Snowland
-![2024-08-04_21 55 48](https://github.com/user-attachments/assets/25aac3b0-c8fb-427e-b575-aa0cc685eda8)
+![2024-08-04_21 58 17](https://github.com/user-attachments/assets/1826d2b5-827a-41ef-b985-b6a43b5fe17b)
 
-### 🟢 🌐 Stone Spike
-### 🟢 🌐 Terra Spike
+### 🟢 🌐 Spike Amathyst
+![2024-07-15_14 22 00](https://github.com/user-attachments/assets/c10fec1e-0028-493e-a34a-3b3eaba99f81)
+
+### 🟢 🌐 Spike Ice
+![2024-07-30_15 36 30](https://github.com/user-attachments/assets/9cfc3b34-6b1e-4f96-8396-2263562b53c0)
+
+### 🟢 🌐 Spike Stone
+![2024-08-04_22 08 46](https://github.com/user-attachments/assets/abbcf545-46bf-4db0-bd74-01d777f672f7)
+
+### 🟢 🌐 Spike Terra
+![2024-08-04_22 13 00](https://github.com/user-attachments/assets/06f01778-e214-4bc4-b919-178cd1de7346)
+
 ### 🟢 🌐 The Aspirant
 ### 🟡 🌐 The Walking Tree
 ### 🟢 🌐 Tower of The Forest

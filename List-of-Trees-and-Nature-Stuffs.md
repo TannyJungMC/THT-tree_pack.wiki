@@ -51,7 +51,7 @@ Symbols
 ![2024-07-25_16 05 46](https://github.com/user-attachments/assets/2e133eb4-c32f-4e39-b9e1-5ffc489884b4)
 
 ### 🟢 🔰 Christmas Tree
-![2024-07-25_16 49 42](https://github.com/user-attachments/assets/e292abd0-a455-4ef1-8f62-dcd3d61e616b)
+![2024-08-04_21 26 43](https://github.com/user-attachments/assets/7fe40cf5-118c-4d54-8ef7-20dc560424f0)
 
 ### 🟢 🌐 Coconut Tree
 ![2024-07-25_14 46 04](https://github.com/user-attachments/assets/bc3940e2-3b26-4336-8230-9ae41f74a918)
@@ -90,8 +90,14 @@ Symbols
 ![2024-08-02_21 07 52](https://github.com/user-attachments/assets/539e38cf-43fd-4b31-9c54-de8629d84018)
 
 ### 🟢 🌐 Sky Island (Chain)
+![2024-08-04_20 12 35](https://github.com/user-attachments/assets/f4cf2d47-8d85-48c2-85bc-8ef58a45e961)
+
 ### 🟢 🌐 Snow White
+![2024-08-04_21 29 02](https://github.com/user-attachments/assets/e2f6ce20-e3d7-4dfd-ac1b-1e0e83f4c12e)
+
 ### 🟢 🌐 Snowland
+![2024-08-04_21 55 48](https://github.com/user-attachments/assets/25aac3b0-c8fb-427e-b575-aa0cc685eda8)
+
 ### 🟢 🌐 Stone Spike
 ### 🟢 🌐 Terra Spike
 ### 🟢 🌐 The Aspirant

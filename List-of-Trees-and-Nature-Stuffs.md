@@ -92,16 +92,16 @@ Symbols
 ### 🟢 🌐 Snowland
 ![2024-08-04_21 58 17](https://github.com/user-attachments/assets/1826d2b5-827a-41ef-b985-b6a43b5fe17b)
 
-### 🟢 🌐 Spike Amathyst
+### 🟢 🌐 Spike (Amathyst)
 ![2024-07-15_14 22 00](https://github.com/user-attachments/assets/c10fec1e-0028-493e-a34a-3b3eaba99f81)
 
-### 🟢 🌐 Spike Ice
+### 🟢 🌐 Spike (Ice)
 ![2024-07-30_15 36 30](https://github.com/user-attachments/assets/9cfc3b34-6b1e-4f96-8396-2263562b53c0)
 
-### 🟢 🌐 Spike Stone
+### 🟢 🌐 Spike (Stone)
 ![2024-08-04_22 08 46](https://github.com/user-attachments/assets/abbcf545-46bf-4db0-bd74-01d777f672f7)
 
-### 🟢 🌐 Spike Terra
+### 🟢 🌐 Spike (Terra)
 ![2024-08-04_22 13 00](https://github.com/user-attachments/assets/06f01778-e214-4bc4-b919-178cd1de7346)
 
 ### 🟢 🌐 The Aspirant

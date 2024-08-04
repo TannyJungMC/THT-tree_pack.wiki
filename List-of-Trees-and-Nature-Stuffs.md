@@ -48,7 +48,7 @@ Symbols
 ![2024-07-25_16 05 46](https://github.com/user-attachments/assets/2e133eb4-c32f-4e39-b9e1-5ffc489884b4)
 
 ### 🟢 🔰 Christmas Tree
-![2024-08-04_21 26 43](https://github.com/user-attachments/assets/7fe40cf5-118c-4d54-8ef7-20dc560424f0)
+![2024-08-05_02 32 40](https://github.com/user-attachments/assets/aaabef62-723b-4d3a-9025-35ed000eb859)
 
 ### 🟢 🌐 Coconut Tree
 ![2024-07-25_14 46 04](https://github.com/user-attachments/assets/bc3940e2-3b26-4336-8230-9ae41f74a918)
@@ -90,7 +90,7 @@ Symbols
 ![2024-08-05_02 18 36](https://github.com/user-attachments/assets/9f80ad5c-1f39-4764-aee1-73625677e865)
 
 ### 🟢 🌐 Snowland
-![2024-08-04_21 58 17](https://github.com/user-attachments/assets/1826d2b5-827a-41ef-b985-b6a43b5fe17b)
+![2024-08-05_02 27 02](https://github.com/user-attachments/assets/0fc3af39-2a39-4d41-86ae-c006b510f713)
 
 ### 🟢 🌐 Spike (Amathyst)
 ![2024-07-15_14 22 00](https://github.com/user-attachments/assets/c10fec1e-0028-493e-a34a-3b3eaba99f81)

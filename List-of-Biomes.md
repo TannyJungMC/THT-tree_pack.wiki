@@ -186,7 +186,7 @@ Shortcuts
 > 
 > **Species** : Snow White
 
-![media](https://github.com/TannyJungMC/THT-tree_pack/assets/42003724/462564bf-3d30-4bb3-9407-d5a2684f58bc)
+![2024-08-06_17 04 10](https://github.com/user-attachments/assets/7818dad5-a052-4b41-938c-9d2403e1c416)
 
 ### ⚫ Soul Sand Valley
 

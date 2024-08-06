@@ -2,7 +2,7 @@ Symbols
 > * ⚫ = Not Supported (like cave and nether biomes)
 > * 🔴 = Not Update Yet
 > * 🟡 = Work in Progress
-> * 🟢 = Supported By Default
+> * 🟢 = Supported
 
 Shortcuts
 > * [Vanilla](https://github.com/TannyJungMC/THT-tree_pack/wiki/Biomes-and-Species#vanilla)

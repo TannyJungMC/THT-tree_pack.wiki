@@ -87,7 +87,7 @@ Symbols
 ![2024-08-04_20 12 35](https://github.com/user-attachments/assets/f4cf2d47-8d85-48c2-85bc-8ef58a45e961)
 
 ### 🟢 🌐 Snow White
-![2024-08-05_02 18 36](https://github.com/user-attachments/assets/9f80ad5c-1f39-4764-aee1-73625677e865)
+![2024-08-06_20 33 09](https://github.com/user-attachments/assets/2b6e3b94-ee7f-4c32-b1fc-b3d375224dc5)
 
 ### 🟢 🌐 Snowland
 ![2024-08-05_02 27 02](https://github.com/user-attachments/assets/0fc3af39-2a39-4d41-86ae-c006b510f713)
@@ -108,6 +108,6 @@ Symbols
 ### 🟡 🌐 The Walking Tree
 ### 🟢 🌐 Tower of The Forest
 ### 🟢 🌐 Wendy
-![2024-08-05_02 15 26](https://github.com/user-attachments/assets/d23e30cf-ce70-48f2-a234-67235a6bcbe2)
+![2024-08-06_20 31 17](https://github.com/user-attachments/assets/871fd04e-7b0c-4631-bcd7-47a5d065bdcb)
 
 ### 🟢 🌐 Yokai

@@ -105,9 +105,18 @@ Symbols
 ![2024-08-04_22 13 00](https://github.com/user-attachments/assets/06f01778-e214-4bc4-b919-178cd1de7346)
 
 ### 🟢 🌐 The Aspirant
+![2024-08-07_15 03 51](https://github.com/user-attachments/assets/e5bbba81-115b-4915-9c69-7c4236a1f812)
+
 ### 🟡 🌐 The Walking Tree
+![2024-08-07_15 25 09](https://github.com/user-attachments/assets/6bc043ae-31ad-452c-b743-a2c457dd7779)
+
 ### 🟢 🌐 Tower of The Forest
+![2024-08-07_16 04 18](https://github.com/user-attachments/assets/ede2becc-c737-42a6-918a-4838c706ea41)
+
 ### 🟢 🌐 Wendy
 ![2024-08-06_20 31 17](https://github.com/user-attachments/assets/871fd04e-7b0c-4631-bcd7-47a5d065bdcb)
+
+### 🟢 🌐 White Fairy
+![2024-08-07_17 01 54](https://github.com/user-attachments/assets/a64d1fea-9ac6-4ff9-a1bf-4e1290d37335)
 
 ### 🟢 🌐 Yokai

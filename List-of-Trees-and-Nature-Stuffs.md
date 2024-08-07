@@ -107,7 +107,7 @@ Symbols
 ### 🟢 🌐 The Aspirant
 ![2024-08-07_15 03 51](https://github.com/user-attachments/assets/e5bbba81-115b-4915-9c69-7c4236a1f812)
 
-### 🟡 🌐 The Walking Tree
+### 🟢 🌐 The Walking Tree
 ![2024-08-07_15 25 09](https://github.com/user-attachments/assets/6bc043ae-31ad-452c-b743-a2c457dd7779)
 
 ### 🟢 🌐 Tower of The Forest
@@ -120,3 +120,4 @@ Symbols
 ![2024-08-07_17 23 20](https://github.com/user-attachments/assets/fd1d6ed0-5129-414a-925a-3c5415b4fb89)
 
 ### 🟢 🌐 Yokai
+![2024-08-07_18 02 33](https://github.com/user-attachments/assets/928c8ea9-147a-4901-ac9e-21c002327371)

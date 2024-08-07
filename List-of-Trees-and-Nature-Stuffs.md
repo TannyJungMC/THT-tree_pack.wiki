@@ -8,12 +8,10 @@ Symbols
 
 
 # ------------------------------
-# From Old Versions (Structures)
+# From Old Version (Structures)
 
 🔴 The Abundance of Nothing 🔴 Parasite 🔴 Impostor 🔴 Shelter 🔴 Arid 🔴 Another 🔴 Wasteland 🔴 Terres Terria 🔴 Unreturned 🔴 Mangrove 🔴 Fallow 🔴 Cloudy Sky 🔴 Sibling 🔴 Shadow's Hammer 🔴 Double Bow 🔴 Whisper 🔴 Brown Mushroom 🔴 Seal 🔴 Stake 🔴 Broccoli 🔴 Baobab 🔴 Fallen Angle 🔴 Kronos 🔴 Hansel and Gretel 🔴 Waystone 🔴 Umbrella 🔴 Shape Shifter 🔴 Catapult 🔴 Catalyst 🔴 Hordes 🔴 Siege 🔴 Shadow of Death 🔴 Dean 🔴 Raiden 🔴 Skyscraper 🔴 The Twin 🔴 Monolith 🔴 Hydra 🔴 Empyrean 🔴 Bonzai 🔴 Redwood 🔴 Escort 🔴 Hands of The Jungle 🔴 Origin 🔴 Sky Island (Big) 🔴 Lotus 🔴 Water Lily
 
-# ------------------------------
-# WIP
 # ------------------------------
 
 

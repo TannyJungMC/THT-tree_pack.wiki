@@ -117,6 +117,6 @@ Symbols
 ![2024-08-06_20 31 17](https://github.com/user-attachments/assets/871fd04e-7b0c-4631-bcd7-47a5d065bdcb)
 
 ### 🟢 🌐 White Fairy
-![2024-08-07_17 01 54](https://github.com/user-attachments/assets/a64d1fea-9ac6-4ff9-a1bf-4e1290d37335)
+![2024-08-07_17 23 20](https://github.com/user-attachments/assets/fd1d6ed0-5129-414a-925a-3c5415b4fb89)
 
 ### 🟢 🌐 Yokai

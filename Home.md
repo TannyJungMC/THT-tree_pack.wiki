@@ -1,6 +1,1 @@
-
-
-
-
-
-**Wiki topics is at your right --->**
+Moved To https://sites.google.com/view/tannyjung/minecraft/tht

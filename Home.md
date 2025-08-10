@@ -1,1 +1,1 @@
-Moved to https://sites.google.com/view/tannyjung/minecraft/tht
+Moved to https://sites.google.com/view/tannyjung/minecraft-projects/tans-huge-trees
